@@ -5,7 +5,7 @@ powered by [gollum](https://github.com/gollum/gollum)
 ## Whovian
 Who are we?We are `Whovian`.
 
-`Whovian` is the name of fans of D.W.
+`Whovian` is the name of all fans of D.W.
 
 ## Resources
 
