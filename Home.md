@@ -9,4 +9,4 @@ Who are we?We are `Whovian`.
 
 ## Resources
 
-1、[中文世界的Doctor Who资源](./1.中文世界资源)
+1、[中文世界的Doctor Who资源](./1 中文世界资源)
